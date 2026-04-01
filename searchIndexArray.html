@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body style="text-align: center;">
+    <h1>Search Index Array</h1>
+    <button onclick="Lindexof()">IndexOf</button>
+    <button onclick="lastindexof()">LastIndexOf</button>
+    <p id="output"></p>
+
+
+    <script>
+
+        const fruits = ["WaterMelon","Kiwi","Amla","Strawberry","Orange"];
+
+        function show(message){
+            document.getElementById("output").innerText = message;
+        }
+
+        function Lindexof()
+        {
+            const index = fruits.indexOf("Orange");
+            show( `result: ${index}`);  
+        }
+
+        
+        function lastindexof()
+        {
+            const index = fruits.lastIndexOf("Orange");
+            show(`lastIndexOf result: ${index}`);
+        }
+
+    </script>
+</body>
+</html>
